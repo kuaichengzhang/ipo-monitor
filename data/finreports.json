@@ -1,6 +1,21 @@
 [
   {
     "exchange": "港交所",
+    "company_name": "BITSTRAT HLDGS",
+    "stock_code": "06113",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-02",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120202547.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "5d0124d8fa505c60"
+  },
+  {
+    "exchange": "港交所",
     "company_name": "COASTAL GL",
     "stock_code": "01124",
     "report_type": "Interim Results",
