@@ -16,6 +16,21 @@
   },
   {
     "exchange": "港交所",
+    "company_name": "LIFETECH SCI",
+    "stock_code": "01302",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Interim Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-04",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1204/2026120402342.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "3697bd4a80a136b3"
+  },
+  {
+    "exchange": "港交所",
     "company_name": "VICTORY SEC",
     "stock_code": "08540",
     "report_type": "Annual Results",
