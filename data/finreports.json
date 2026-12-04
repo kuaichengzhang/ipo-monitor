@@ -1,5 +1,35 @@
 [
   {
+    "exchange": "深交所",
+    "company_name": "牧原股份",
+    "stock_code": "002714",
+    "report_type": "三季报",
+    "report_period": "2026年第三季度",
+    "title": "2026年第三季度报告（更正后）",
+    "announcement_date": "2026-12-04",
+    "announcement_url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706704.PDF",
+    "source": "CNINFO",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "0095b262072f07a4"
+  },
+  {
+    "exchange": "港交所",
+    "company_name": "VICTORY SEC",
+    "stock_code": "08540",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Share Scheme / Other - Miscellaneous]",
+    "announcement_date": "2026-12-03",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120302391.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "c779bb9724f4d63b"
+  },
+  {
     "exchange": "港交所",
     "company_name": "BITSTRAT HLDGS",
     "stock_code": "06113",
