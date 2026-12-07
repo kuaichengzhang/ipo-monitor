@@ -1,5 +1,20 @@
 [
   {
+    "exchange": "港交所",
+    "company_name": "TRILLION HLDG",
+    "stock_code": "02175",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-06",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1206/2026120600011.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "d19a07a36926f482"
+  },
+  {
     "exchange": "深交所",
     "company_name": "牧原股份",
     "stock_code": "002714",
