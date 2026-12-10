@@ -1,6 +1,36 @@
 [
   {
     "exchange": "港交所",
+    "company_name": "IDREAMSKY",
+    "stock_code": "01119",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-10",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1210/2026121000001.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "e275a6ae8345e8bd"
+  },
+  {
+    "exchange": "港交所",
+    "company_name": "YS DIGIFAVOR",
+    "stock_code": "03773",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Share Scheme]",
+    "announcement_date": "2026-12-09",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1209/2026120901223.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "8219d7d9b2dfe562"
+  },
+  {
+    "exchange": "港交所",
     "company_name": "TRILLION HLDG",
     "stock_code": "02175",
     "report_type": "Annual Results",
