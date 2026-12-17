@@ -1,5 +1,20 @@
 [
   {
+    "exchange": "港交所",
+    "company_name": "NEW GONOW RV",
+    "stock_code": "00805",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-17",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701577.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "142132038a42f83a"
+  },
+  {
     "exchange": "深交所",
     "company_name": "中科磁业",
     "stock_code": "301141",
