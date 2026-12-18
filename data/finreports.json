@@ -1,6 +1,51 @@
 [
   {
     "exchange": "港交所",
+    "company_name": "ANCHORSTONE",
+    "stock_code": "01592",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-18",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801631.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "fc3b21eb292b10eb"
+  },
+  {
+    "exchange": "港交所",
+    "company_name": "HIPINE",
+    "stock_code": "02583",
+    "report_type": "Profit Warning",
+    "report_period": "",
+    "title": "Announcements and Notices - [Inside Information / Profit Warning]",
+    "announcement_date": "2026-12-18",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801607.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "e55da28dab7e8048"
+  },
+  {
+    "exchange": "港交所",
+    "company_name": "SDHG",
+    "stock_code": "00412",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-18",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121801627.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "1e076fc75f780a0a"
+  },
+  {
+    "exchange": "港交所",
     "company_name": "NEW GONOW RV",
     "stock_code": "00805",
     "report_type": "Annual Results",
@@ -3598,21 +3643,6 @@
     "sub_industry": "",
     "is_18a": false,
     "uid": "ad158bc7c44d3ee6"
-  },
-  {
-    "exchange": "港交所",
-    "company_name": "ANCHORSTONE",
-    "stock_code": "01592",
-    "report_type": "Annual Results",
-    "report_period": "",
-    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
-    "announcement_date": "2026-11-03",
-    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1103/2026110302431.pdf",
-    "source": "HKEX",
-    "industry": "",
-    "sub_industry": "",
-    "is_18a": false,
-    "uid": "fc3b21eb292b10eb"
   },
   {
     "exchange": "港交所",
@@ -39553,21 +39583,6 @@
     "sub_industry": "",
     "is_18a": false,
     "uid": "d870ab2ff87e74f0"
-  },
-  {
-    "exchange": "港交所",
-    "company_name": "HIPINE",
-    "stock_code": "02583",
-    "report_type": "Profit Warning",
-    "report_period": "",
-    "title": "Announcements and Notices - [Inside Information / Profit Warning]",
-    "announcement_date": "2026-07-28",
-    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0728/2026072801363.pdf",
-    "source": "HKEX",
-    "industry": "",
-    "sub_industry": "",
-    "is_18a": false,
-    "uid": "e55da28dab7e8048"
   },
   {
     "exchange": "港交所",
