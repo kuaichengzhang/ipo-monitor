@@ -1,6 +1,36 @@
 [
   {
     "exchange": "港交所",
+    "company_name": "SAIMO",
+    "stock_code": "02571",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Business Update / Other - Miscellaneous]",
+    "announcement_date": "2026-12-21",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122101528.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "32be081fe8fca1b2"
+  },
+  {
+    "exchange": "港交所",
+    "company_name": "GOLDEN FAITH GP",
+    "stock_code": "02863",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results]",
+    "announcement_date": "2026-12-21",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1221/2026122101508.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "7201784377ee141e"
+  },
+  {
+    "exchange": "港交所",
     "company_name": "ANCHORSTONE",
     "stock_code": "01592",
     "report_type": "Annual Results",
