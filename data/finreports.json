@@ -1,6 +1,21 @@
 [
   {
     "exchange": "港交所",
+    "company_name": "PRINX CHENGSHAN",
+    "stock_code": "01809",
+    "report_type": "Profit Warning",
+    "report_period": "",
+    "title": "Announcements and Notices - [Profit Warning / Inside Information]",
+    "announcement_date": "2026-12-23",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1223/2026122301317.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "c904627831f9b391"
+  },
+  {
+    "exchange": "港交所",
     "company_name": "SAIMO",
     "stock_code": "02571",
     "report_type": "Annual Results",
