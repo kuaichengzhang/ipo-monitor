@@ -1,6 +1,21 @@
 [
   {
     "exchange": "港交所",
+    "company_name": "PALINDA GROUP",
+    "stock_code": "08179",
+    "report_type": "Annual Results",
+    "report_period": "",
+    "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+    "announcement_date": "2026-12-24",
+    "announcement_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401311.pdf",
+    "source": "HKEX",
+    "industry": "",
+    "sub_industry": "",
+    "is_18a": false,
+    "uid": "362a7426b72f9933"
+  },
+  {
+    "exchange": "港交所",
     "company_name": "PRINX CHENGSHAN",
     "stock_code": "01809",
     "report_type": "Profit Warning",
